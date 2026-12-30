@@ -1,0 +1,13 @@
+﻿# Dataset files
+HOUSE NUMBER/DATA/*.mat
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
