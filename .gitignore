@@ -11,3 +11,5 @@ venv/
 
 # Jupyter
 .ipynb_checkpoints/
+
+HOUSE NUMBER/train_32x32.mat
